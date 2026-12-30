@@ -1,0 +1,30 @@
+{
+  "/": [
+    "🗺️ World",
+    "🌌 Planes of Creation",
+    "🔱 Gods of Thauriga"
+  ],
+  "/🗺️ World": [
+    "Setting Overview",
+    "Myth of Creation",
+    "The Long Eclipse"
+  ],
+  "/🌌 Planes of Creation": [
+    "Álym",
+    "Dásos",
+    "Thaurune",
+    "Elysia",
+    "Tárthos"
+  ],
+  "/🔱 Gods of Thauriga": [
+    "Aurys",
+    "Aphaestis",
+    "Areia",
+    "Arvera",
+    "Ebysseus",
+    "Selene",
+    "Seryn",
+    "Tethym",
+    "Nelthares"
+  ]
+}
